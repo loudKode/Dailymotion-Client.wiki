@@ -20,3 +20,5 @@ Welcome to the Dailymotion-Client wiki!
 ![https://i.postimg.cc/Hx3S8L3B/ure-Wiz296.png](https://i.postimg.cc/Hx3S8L3B/ure-Wiz296.png)
 
 ![https://i.postimg.cc/XvkLtJM4/ure-Wiz297.png](https://i.postimg.cc/XvkLtJM4/ure-Wiz297.png)
+
+![https://i.postimg.cc/SNK4gp7H/ure-Wiz300.png](https://i.postimg.cc/SNK4gp7H/ure-Wiz300.png)
