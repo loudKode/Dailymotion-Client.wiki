@@ -2,7 +2,7 @@ Welcome to the Dailymotion-Client wiki!
 
 * upload local videos
 * upload remote videos
-* whatch videos in (144-240-380-480-720)
+* watch videos in (144p-240p-380p-480p-720p)
 * generate direct mp4 video links [(Video)](https://www.dailymotion.com/video/x7bdcfq)
 * share videos
 * edit video settings
