@@ -14,6 +14,7 @@ Welcome to the Dailymotion-Client wiki!
 * [x] Import playlist to your Account
 * [x] Add video/s To playlist
 * [x] Parsing User Playlists ([Screenshot](https://i.postimg.cc/MZQFpT5Y/Dailymotion5.png))
+* [x] Close user videos to your account
 
 
 `Download:`
