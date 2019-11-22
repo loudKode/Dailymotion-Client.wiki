@@ -13,7 +13,7 @@ Welcome to the Dailymotion-Client wiki!
 * [x] Create, Delete, Edit Playlist
 * [x] Import playlist to your Account
 * [x] Add video/s To playlist
-
+* [x] Parsing User Playlists ([Screenshot](https://i.postimg.cc/MZQFpT5Y/Dailymotion5.png))
 `Download:`
 [https://github.com/loudKode/Dailymotion-Client/releases](https://github.com/loudKode/Dailymotion-Client/releases)
 
