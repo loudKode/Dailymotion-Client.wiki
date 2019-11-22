@@ -27,7 +27,7 @@ Welcome to the Dailymotion-Client wiki!
 
 ![https://i.postimg.cc/fTJPCfGf/Dailymotion2.png](https://i.postimg.cc/fTJPCfGf/Dailymotion2.png)
 
-![https://i.postimg.cc/XvkLtJM4/ure-Wiz297.png](https://i.postimg.cc/XvkLtJM4/ure-Wiz297.png)
+![https://i.postimg.cc/52kL3wML/Dailymotion4.png](https://i.postimg.cc/52kL3wML/Dailymotion4.png)
 
 ![https://i.postimg.cc/C5KPXxvy/Dailymotion-Client-rohym4-QYi-D.png](https://i.postimg.cc/C5KPXxvy/Dailymotion-Client-rohym4-QYi-D.png)
 
