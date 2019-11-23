@@ -14,13 +14,13 @@ Welcome to the Dailymotion-Client wiki!
 * [x] Import playlist to your Account
 * [x] Add video/s To playlist
 * [x] Parsing User Playlists ([Screenshot](https://i.postimg.cc/MZQFpT5Y/Dailymotion5.png))
-* [x] Close user videos to your account
+* [x] Clone user videos to your account
 
 
 `Download:`
 [https://github.com/loudKode/Dailymotion-Client/releases](https://github.com/loudKode/Dailymotion-Client/releases)
 
-![https://i.postimg.cc/28SYDWP1/Dailymotion-Client-v-O1w8b7-DUe.png](https://i.postimg.cc/28SYDWP1/Dailymotion-Client-v-O1w8b7-DUe.png)
+![https://i.postimg.cc/wBrYx1XH/Dailymotion6.png](https://i.postimg.cc/wBrYx1XH/Dailymotion6.png)
 
 ![https://i.postimg.cc/fyJV7H71/ure-Wiz293.png](https://i.postimg.cc/fyJV7H71/ure-Wiz293.png)
 
