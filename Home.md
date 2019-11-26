@@ -16,6 +16,7 @@ Welcome to the Dailymotion-Client wiki!
 * [x] Parsing User Playlists ([Screenshot](https://i.postimg.cc/MZQFpT5Y/Dailymotion5.png))
 * [x] Clone user videos to your account
 * [x] Download playlist
+* [x] detect fake videos (![Screen](https://i.postimg.cc/pLjyN2DB/Dailymotion-Client-Dc-Ueebrf-YY.png))
 
 `Download:`
 [https://github.com/loudKode/Dailymotion-Client/releases](https://github.com/loudKode/Dailymotion-Client/releases)
