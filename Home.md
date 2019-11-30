@@ -11,12 +11,14 @@ Welcome to the Dailymotion-Client wiki!
 * [x] Send **public** video from dailymotion account to [Supported Cloud Services](https://github.com/loudKode/Easy-Cloud-Integration/wiki/Supported-Cloud-Services) with ability to specify transferred [video resolution](https://i.postimg.cc/HsVnV1tC/ure-Wiz660.png)
 * [x] extract playlist content
 * [x] Create, Delete, Edit Playlist
-* [x] Import playlist to your Account
+* [x] Import a playlist to your Account
 * [x] Add video/s To playlist
 * [x] Parsing User Playlists ([Screenshot](https://i.postimg.cc/MZQFpT5Y/Dailymotion5.png))
 * [x] Clone user videos to your account
 * [x] Download playlist
 * [x] detect fake videos ([Screen](https://i.postimg.cc/pLjyN2DB/Dailymotion-Client-Dc-Ueebrf-YY.png))
+* [x] search videos
+
 
 `Download:`
 [https://github.com/loudKode/Dailymotion-Client/releases](https://github.com/loudKode/Dailymotion-Client/releases)
