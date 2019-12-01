@@ -1,6 +1,5 @@
 <p align="center">
   <b>main screen:</b><br>
-  <br><br>
 <img src="https://i.postimg.cc/FKshzFkB/3.png">
 </p>
 
