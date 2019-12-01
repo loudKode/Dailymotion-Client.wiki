@@ -1,4 +1,6 @@
-Welcome to the Dailymotion-Client wiki!
+you get access to your subscriptions, your playlists, your liked videos, your watch history, and your favorites. Additionally, Dailymotion Client lists out all your subscriptions beneath, allowing you to rearrange them at will, while also displaying the number of new videos attached to those channels
+
+
 
 * [x] upload local videos
 * [x] upload **remote** videos
