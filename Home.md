@@ -41,3 +41,5 @@ you get access to your subscriptions, your playlists, your liked videos, your wa
 ![https://i.postimg.cc/C5KPXxvy/Dailymotion-Client-rohym4-QYi-D.png](https://i.postimg.cc/C5KPXxvy/Dailymotion-Client-rohym4-QYi-D.png)
 
 ![https://i.postimg.cc/XNFLYD6h/Dailymotion3.png](https://i.postimg.cc/XNFLYD6h/Dailymotion3.png)
+
+![https://i.postimg.cc/FKshzFkB/3.png](https://i.postimg.cc/FKshzFkB/3.png)
