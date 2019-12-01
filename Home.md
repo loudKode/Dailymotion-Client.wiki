@@ -19,7 +19,8 @@ you get access to your subscriptions, your playlists, your liked videos, your wa
 * [x] Clone user videos to your account
 * [x] Download playlist
 * [x] detect fake videos ([Screen](https://i.postimg.cc/pLjyN2DB/Dailymotion-Client-Dc-Ueebrf-YY.png))
-* [x] search videos
+* [x] search videos [Link1](https://github.com/loudKode/Dailymotion-Client/wiki/AdvancedSearch-(without-login)) | [Link2](https://github.com/loudKode/Dailymotion-Client/wiki/AdvancedSearch-(with-login))
+
 
 
 `Download:`
