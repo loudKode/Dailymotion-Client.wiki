@@ -1,10 +1,10 @@
 <p align="center">
   <b>main screen:</b><br>
   <br><br>
-  <img src="http://s.4cdn.org/image/title/105.gif">
+![https://i.postimg.cc/FKshzFkB/3.png](https://i.postimg.cc/FKshzFkB/3.png)
 </p>
 **main screen**
-![https://i.postimg.cc/FKshzFkB/3.png](https://i.postimg.cc/FKshzFkB/3.png)
+
 
 ![https://i.postimg.cc/gkVpKLv7/ure-Wiz831.png](https://i.postimg.cc/gkVpKLv7/ure-Wiz831.png)
 
