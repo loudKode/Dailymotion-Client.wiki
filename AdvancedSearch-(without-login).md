@@ -6,4 +6,6 @@
 
 ![https://i.postimg.cc/htBw4CQy/ure-Wiz828.png](https://i.postimg.cc/htBw4CQy/ure-Wiz828.png)
 
+![https://i.postimg.cc/T1xm5Wj6/ure-Wiz830.png](https://i.postimg.cc/T1xm5Wj6/ure-Wiz830.png)
+
 ![https://i.postimg.cc/MHBPqR6J/ure-Wiz829.png](https://i.postimg.cc/MHBPqR6J/ure-Wiz829.png)
