@@ -20,7 +20,8 @@ you get access to your subscriptions, your playlists, your liked videos, your wa
 * [x] Download playlist
 * [x] detect fake videos ([Screen](https://i.postimg.cc/pLjyN2DB/Dailymotion-Client-Dc-Ueebrf-YY.png))
 * [x] search videos [Link1](https://github.com/loudKode/Dailymotion-Client/wiki/AdvancedSearch-(without-login)) | [Link2](https://github.com/loudKode/Dailymotion-Client/wiki/AdvancedSearch-(with-login))
-* [ ] Set custom thumbnail for video
+* [x] Set custom thumbnail
+* [x] import videos from youtube/vimeo to your Account (server-to-server)
 
 
 
