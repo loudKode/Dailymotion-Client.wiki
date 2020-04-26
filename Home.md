@@ -28,7 +28,7 @@ you get access to your subscriptions, your playlists, your liked videos, your wa
 `Download:`
 [https://github.com/loudKode/Dailymotion-Client/releases](https://github.com/loudKode/Dailymotion-Client/releases)
 
-![https://i.postimg.cc/rwtQX5pV/4.png](https://i.postimg.cc/rwtQX5pV/4.png)
+![main_shot](https://i.postimg.cc/59BtbQdn/Dailymotion-Client-buw-Ebyl8v-S.png)
 
 ![https://i.postimg.cc/fyJV7H71/ure-Wiz293.png](https://i.postimg.cc/fyJV7H71/ure-Wiz293.png)
 
